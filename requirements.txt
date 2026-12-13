@@ -24,6 +24,7 @@ joblib
 requests
 beautifulsoup4
 lxml
+schedule
 
 # Application / API
 streamlit

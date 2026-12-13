@@ -31,6 +31,11 @@ Doua Ghidaoui
 Fatma Hmissi 
 Rayen Ouerteni
 
+## Quick start (Data Engineering module)
+
+See [`src/data_engineering/README.md`](src/data_engineering/README.md) for installation, collection,
+the Job Monitor (`streamlit run app/job_monitor.py`) and the `cleaned_jobs.csv` export.
+
 ## Project Status
 
 🚧 Under development

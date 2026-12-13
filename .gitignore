@@ -220,3 +220,7 @@ Thumbs.db
 desktop.ini
 # Python virtual environments
 .venv*/
+
+# Pages reelles sauvegardees pour les tests du parser (Module 1)
+tests/fixtures/*
+!tests/fixtures/.gitkeep

@@ -90,7 +90,7 @@ An LLM may later be integrated to improve explanations and roadmap generation, w
 - [x] Career Advisor node implemented.
 - [x] Career recommendations include priority and learning actions.
 - [x] Basic workflow tests implemented.
-- [ ] Integration with Member 1's real functions.
+- [ ] Integration with Member 1's real functions. *(available: `src.data_engineering.collector.get_job_data()` — not yet wired into `tools.py`)*
 - [ ] Integration with Member 2's real functions.
 - [ ] Integration with Member 3's real functions.
 - [ ] Integration with Member 4's real functions.
