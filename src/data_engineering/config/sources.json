@@ -1,0 +1,13 @@
+{
+  "pfebooks": {
+    "enabled": true,
+    "authorization": {
+      "confirmed": true,
+      "reference": "A COMPLETER : date, signataire et emplacement de la preuve"
+    },
+    "delay_seconds": 3,
+    "detail_limit": 20,
+    "max_pages": null,
+    "interval_minutes": 1440
+  }
+}
