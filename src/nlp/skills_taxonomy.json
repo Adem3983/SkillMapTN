@@ -1,0 +1,3114 @@
+{
+ "version": 1,
+ "description": "Taxonomie SKILLMAP TN (Member 2). scope: any | no_sujet (ignore la section 'Le sujet') | list_only (seulement dans une ligne 'Competences et outils : ...').",
+ "categories": {
+  "Langage": {
+   "it": true
+  },
+  "Data & BI": {
+   "it": true
+  },
+  "ML & IA": {
+   "it": true
+  },
+  "Base de données": {
+   "it": true
+  },
+  "Web & Mobile": {
+   "it": true
+  },
+  "DevOps & Cloud": {
+   "it": true
+  },
+  "Sécurité & Réseaux": {
+   "it": true
+  },
+  "Embarqué & IoT": {
+   "it": true
+  },
+  "ERP & Low-code": {
+   "it": true
+  },
+  "Test & Qualité": {
+   "it": true
+  },
+  "Méthode & Outil": {
+   "it": true
+  },
+  "Design & Marketing": {
+   "it": false
+  },
+  "Normes & Domaine": {
+   "it": false
+  },
+  "Industrie & Énergie": {
+   "it": false
+  },
+  "Bureautique": {
+   "it": false
+  },
+  "Concept général": {
+   "it": false
+  }
+ },
+ "skills": [
+  {
+   "name": "Python",
+   "category": "Langage",
+   "aliases": [
+    "python"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "R",
+   "category": "Langage",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "R"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "SQL",
+   "category": "Langage",
+   "aliases": [
+    "sql",
+    "t-sql",
+    "pl/sql"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Java",
+   "category": "Langage",
+   "aliases": [
+    "java",
+    "java ee",
+    "j2ee"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "JavaScript",
+   "category": "Langage",
+   "aliases": [
+    "javascript",
+    "ecmascript"
+   ],
+   "case_sensitive_aliases": [
+    "JS"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "TypeScript",
+   "category": "Langage",
+   "aliases": [
+    "typescript"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "C",
+   "category": "Langage",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "C"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "C++",
+   "category": "Langage",
+   "aliases": [
+    "c++"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "C#",
+   "category": "Langage",
+   "aliases": [
+    "c#",
+    "c sharp"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "PHP",
+   "category": "Langage",
+   "aliases": [
+    "php"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Dart",
+   "category": "Langage",
+   "aliases": [
+    "dart"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "list_only"
+  },
+  {
+   "name": "Go",
+   "category": "Langage",
+   "aliases": [
+    "golang"
+   ],
+   "case_sensitive_aliases": [
+    "Go"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "Kotlin",
+   "category": "Langage",
+   "aliases": [
+    "kotlin"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Swift",
+   "category": "Langage",
+   "aliases": [
+    "swiftui"
+   ],
+   "case_sensitive_aliases": [
+    "Swift"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "Scala",
+   "category": "Langage",
+   "aliases": [
+    "scala"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Bash",
+   "category": "Langage",
+   "aliases": [
+    "bash",
+    "shell scripting"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "PowerShell",
+   "category": "Langage",
+   "aliases": [
+    "powershell"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "VBA",
+   "category": "Langage",
+   "aliases": [
+    "vba"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "HTML",
+   "category": "Langage",
+   "aliases": [
+    "html",
+    "html5"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "CSS",
+   "category": "Langage",
+   "aliases": [
+    "css",
+    "css3"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Power BI",
+   "category": "Data & BI",
+   "aliases": [
+    "power bi",
+    "powerbi",
+    "power-bi"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Tableau",
+   "category": "Data & BI",
+   "aliases": [
+    "tableau software",
+    "tableau desktop",
+    "tableau public"
+   ],
+   "case_sensitive_aliases": [
+    "Tableau"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "Looker Studio",
+   "category": "Data & BI",
+   "aliases": [
+    "looker studio",
+    "looker"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Qlik",
+   "category": "Data & BI",
+   "aliases": [
+    "qlik",
+    "qlik sense",
+    "qlikview"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Google Analytics",
+   "category": "Data & BI",
+   "aliases": [
+    "google analytics"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Zoho Analytics",
+   "category": "Data & BI",
+   "aliases": [
+    "zoho analytics"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Pandas",
+   "category": "Data & BI",
+   "aliases": [
+    "pandas"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "NumPy",
+   "category": "Data & BI",
+   "aliases": [
+    "numpy"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Matplotlib",
+   "category": "Data & BI",
+   "aliases": [
+    "matplotlib"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Seaborn",
+   "category": "Data & BI",
+   "aliases": [
+    "seaborn"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Plotly",
+   "category": "Data & BI",
+   "aliases": [
+    "plotly"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ETL/ELT",
+   "category": "Data & BI",
+   "aliases": [
+    "etl",
+    "elt"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Airflow",
+   "category": "Data & BI",
+   "aliases": [
+    "airflow"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "dbt",
+   "category": "Data & BI",
+   "aliases": [
+    "dbt"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Talend",
+   "category": "Data & BI",
+   "aliases": [
+    "talend",
+    "talaxie"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP BusinessObjects",
+   "category": "Data & BI",
+   "aliases": [
+    "sap bo",
+    "businessobjects",
+    "sap businessobjects"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Apache Spark",
+   "category": "Data & BI",
+   "aliases": [
+    "spark",
+    "pyspark",
+    "apache spark"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Kafka",
+   "category": "Data & BI",
+   "aliases": [
+    "kafka"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "RabbitMQ",
+   "category": "Data & BI",
+   "aliases": [
+    "rabbitmq"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Hadoop",
+   "category": "Data & BI",
+   "aliases": [
+    "hadoop",
+    "hdfs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Databricks",
+   "category": "Data & BI",
+   "aliases": [
+    "databricks"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Snowflake",
+   "category": "Data & BI",
+   "aliases": [
+    "snowflake"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Apache Iceberg",
+   "category": "Data & BI",
+   "aliases": [
+    "iceberg",
+    "apache iceberg"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Warehouse",
+   "category": "Data & BI",
+   "aliases": [
+    "data warehouse",
+    "datawarehouse",
+    "entrepot de donnees",
+    "entrepots de donnees"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Mart",
+   "category": "Data & BI",
+   "aliases": [
+    "data mart",
+    "data marts"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Business Intelligence",
+   "category": "Data & BI",
+   "aliases": [
+    "business intelligence",
+    "informatique decisionnelle"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Analytics",
+   "category": "Concept général",
+   "aliases": [
+    "data analytics",
+    "data analysis",
+    "analyse de donnees",
+    "analyse des donnees"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Engineering",
+   "category": "Data & BI",
+   "aliases": [
+    "data engineering"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Science",
+   "category": "Concept général",
+   "aliases": [
+    "data science"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Big Data",
+   "category": "Data & BI",
+   "aliases": [
+    "big data",
+    "bigdata"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Visualization",
+   "category": "Data & BI",
+   "aliases": [
+    "data visualization",
+    "data visualisation",
+    "dataviz",
+    "visualisation de donnees"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Data Governance",
+   "category": "Data & BI",
+   "aliases": [
+    "gouvernance des donnees",
+    "data governance"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Machine Learning",
+   "category": "ML & IA",
+   "aliases": [
+    "machine learning",
+    "apprentissage automatique",
+    "apprentissage machine"
+   ],
+   "case_sensitive_aliases": [
+    "ML"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Deep Learning",
+   "category": "ML & IA",
+   "aliases": [
+    "deep learning",
+    "apprentissage profond",
+    "reseaux de neurones"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "scikit-learn",
+   "category": "ML & IA",
+   "aliases": [
+    "scikit-learn",
+    "scikit learn",
+    "sklearn"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "XGBoost",
+   "category": "ML & IA",
+   "aliases": [
+    "xgboost",
+    "lightgbm"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "TensorFlow",
+   "category": "ML & IA",
+   "aliases": [
+    "tensorflow"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "PyTorch",
+   "category": "ML & IA",
+   "aliases": [
+    "pytorch"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Keras",
+   "category": "ML & IA",
+   "aliases": [
+    "keras"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "NLP",
+   "category": "ML & IA",
+   "aliases": [
+    "nlp",
+    "traitement du langage naturel",
+    "natural language processing"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Computer Vision",
+   "category": "ML & IA",
+   "aliases": [
+    "computer vision",
+    "vision par ordinateur",
+    "opencv"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "LLM",
+   "category": "ML & IA",
+   "aliases": [
+    "llm",
+    "llms",
+    "large language model",
+    "grands modeles de langage",
+    "api de modeles de langage",
+    "modeles de langage"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Generative AI",
+   "category": "ML & IA",
+   "aliases": [
+    "ia generative",
+    "generative ai",
+    "genai",
+    "intelligence artificielle generative"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "RAG",
+   "category": "ML & IA",
+   "aliases": [
+    "retrieval-augmented generation",
+    "retrieval augmented generation"
+   ],
+   "case_sensitive_aliases": [
+    "RAG"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "LangChain",
+   "category": "ML & IA",
+   "aliases": [
+    "langchain"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "LangGraph",
+   "category": "ML & IA",
+   "aliases": [
+    "langgraph"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "CrewAI",
+   "category": "ML & IA",
+   "aliases": [
+    "crewai"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MCP",
+   "category": "ML & IA",
+   "aliases": [
+    "model context protocol"
+   ],
+   "case_sensitive_aliases": [
+    "MCP"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Claude",
+   "category": "ML & IA",
+   "aliases": [
+    "claude",
+    "claude api",
+    "claude code"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "OpenAI/ChatGPT",
+   "category": "ML & IA",
+   "aliases": [
+    "openai",
+    "chatgpt",
+    "gpt"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Gemini",
+   "category": "ML & IA",
+   "aliases": [
+    "gemini"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Hugging Face",
+   "category": "ML & IA",
+   "aliases": [
+    "hugging face",
+    "huggingface",
+    "transformers"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MLflow",
+   "category": "ML & IA",
+   "aliases": [
+    "mlflow"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MLOps",
+   "category": "ML & IA",
+   "aliases": [
+    "mlops"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Prompt Engineering",
+   "category": "ML & IA",
+   "aliases": [
+    "prompt engineering"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "AI Agents",
+   "category": "ML & IA",
+   "aliases": [
+    "agent ia",
+    "agents ia",
+    "agents intelligents",
+    "multi-agents",
+    "multi-agent",
+    "ai agents",
+    "agentic",
+    "agentique",
+    "ia agentique",
+    "agent vocal"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "OCR",
+   "category": "ML & IA",
+   "aliases": [
+    "ocr"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Speech (STT/TTS)",
+   "category": "ML & IA",
+   "aliases": [
+    "stt/tts",
+    "speech-to-text",
+    "text-to-speech"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Time Series",
+   "category": "ML & IA",
+   "aliases": [
+    "series temporelles",
+    "time series"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Anomaly Detection",
+   "category": "ML & IA",
+   "aliases": [
+    "detection d'anomalies",
+    "detection des anomalies",
+    "anomaly detection"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Predictive Modeling",
+   "category": "ML & IA",
+   "aliases": [
+    "modeles predictifs",
+    "modele predictif",
+    "analyse predictive",
+    "maintenance predictive",
+    "predictive analytics"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Amazon Bedrock",
+   "category": "ML & IA",
+   "aliases": [
+    "bedrock",
+    "amazon bedrock"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Intelligence artificielle",
+   "category": "Concept général",
+   "aliases": [
+    "intelligence artificielle",
+    "artificial intelligence"
+   ],
+   "case_sensitive_aliases": [
+    "IA",
+    "AI"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Systèmes de recommandation",
+   "category": "ML & IA",
+   "aliases": [
+    "systemes de recommandation",
+    "recommender",
+    "systeme de recommandation"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "PostgreSQL",
+   "category": "Base de données",
+   "aliases": [
+    "postgresql",
+    "postgres"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "pgvector",
+   "category": "Base de données",
+   "aliases": [
+    "pgvector"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MySQL",
+   "category": "Base de données",
+   "aliases": [
+    "mysql",
+    "mariadb"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SQL Server",
+   "category": "Base de données",
+   "aliases": [
+    "sql server",
+    "mssql"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Oracle",
+   "category": "Base de données",
+   "aliases": [
+    "oracle"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "list_only"
+  },
+  {
+   "name": "MongoDB",
+   "category": "Base de données",
+   "aliases": [
+    "mongodb"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Redis",
+   "category": "Base de données",
+   "aliases": [
+    "redis"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Elasticsearch",
+   "category": "Base de données",
+   "aliases": [
+    "elasticsearch"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Neo4j",
+   "category": "Base de données",
+   "aliases": [
+    "neo4j"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Cypher",
+   "category": "Base de données",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "Cypher"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "SQLite",
+   "category": "Base de données",
+   "aliases": [
+    "sqlite"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Recherche vectorielle",
+   "category": "Base de données",
+   "aliases": [
+    "recherche vectorielle",
+    "vector database",
+    "base de donnees vectorielle"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "React",
+   "category": "Web & Mobile",
+   "aliases": [
+    "react",
+    "reactjs",
+    "react.js"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Next.js",
+   "category": "Web & Mobile",
+   "aliases": [
+    "next.js",
+    "nextjs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Angular",
+   "category": "Web & Mobile",
+   "aliases": [
+    "angular",
+    "angularjs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Vue.js",
+   "category": "Web & Mobile",
+   "aliases": [
+    "vue.js",
+    "vuejs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Node.js",
+   "category": "Web & Mobile",
+   "aliases": [
+    "node.js",
+    "nodejs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "NestJS",
+   "category": "Web & Mobile",
+   "aliases": [
+    "nestjs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Express.js",
+   "category": "Web & Mobile",
+   "aliases": [
+    "express.js",
+    "expressjs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Django",
+   "category": "Web & Mobile",
+   "aliases": [
+    "django"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Flask",
+   "category": "Web & Mobile",
+   "aliases": [
+    "flask"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "FastAPI",
+   "category": "Web & Mobile",
+   "aliases": [
+    "fastapi"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Spring Boot",
+   "category": "Web & Mobile",
+   "aliases": [
+    "spring boot",
+    "spring framework"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Spring Batch",
+   "category": "Web & Mobile",
+   "aliases": [
+    "spring batch"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Symfony",
+   "category": "Web & Mobile",
+   "aliases": [
+    "symfony"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Laravel",
+   "category": "Web & Mobile",
+   "aliases": [
+    "laravel"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": ".NET",
+   "category": "Web & Mobile",
+   "aliases": [
+    ".net",
+    "asp.net",
+    "dotnet",
+    ".net core"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MERN Stack",
+   "category": "Web & Mobile",
+   "aliases": [
+    "mern stack",
+    "mern"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Tailwind CSS",
+   "category": "Web & Mobile",
+   "aliases": [
+    "tailwind css",
+    "tailwind"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Bootstrap",
+   "category": "Web & Mobile",
+   "aliases": [
+    "bootstrap"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "REST API",
+   "category": "Web & Mobile",
+   "aliases": [
+    "api rest",
+    "apis rest",
+    "rest api",
+    "api restful",
+    "restful"
+   ],
+   "case_sensitive_aliases": [
+    "REST"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "GraphQL",
+   "category": "Web & Mobile",
+   "aliases": [
+    "graphql"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "OpenAPI",
+   "category": "Web & Mobile",
+   "aliases": [
+    "openapi"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "WebSocket",
+   "category": "Web & Mobile",
+   "aliases": [
+    "socket.io",
+    "websocket",
+    "websockets"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "JWT",
+   "category": "Web & Mobile",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "JWT"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "OAuth",
+   "category": "Web & Mobile",
+   "aliases": [
+    "oauth",
+    "oauth2"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Microservices",
+   "category": "Web & Mobile",
+   "aliases": [
+    "microservices",
+    "microservice"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "React Native",
+   "category": "Web & Mobile",
+   "aliases": [
+    "react native"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Flutter",
+   "category": "Web & Mobile",
+   "aliases": [
+    "flutter"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Expo",
+   "category": "Web & Mobile",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "Expo"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Android",
+   "category": "Web & Mobile",
+   "aliases": [
+    "android"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "iOS",
+   "category": "Web & Mobile",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "iOS"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Storybook",
+   "category": "Web & Mobile",
+   "aliases": [
+    "storybook"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Vite",
+   "category": "Web & Mobile",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "Vite"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "Leaflet",
+   "category": "Web & Mobile",
+   "aliases": [
+    "leaflet"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Streamlit",
+   "category": "Web & Mobile",
+   "aliases": [
+    "streamlit"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Odoo",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "odoo"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Docker",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "docker"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Kubernetes",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "kubernetes",
+    "k8s"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "OpenShift",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "openshift"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Helm",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "helm"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Kustomize",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "kustomize"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "GitOps",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "gitops"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Jenkins",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "jenkins"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "GitHub Actions",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "github actions"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "GitLab CI/CD",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "gitlab ci/cd",
+    "gitlab ci"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "CI/CD",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "ci/cd",
+    "ci-cd",
+    "integration continue"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Git",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "git",
+    "github",
+    "gitlab"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Linux",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "linux",
+    "ubuntu"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Nginx",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "nginx"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Prometheus",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "prometheus"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Grafana",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "grafana"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Loki",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "loki"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Zabbix",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "zabbix"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Alertmanager",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "alertmanager"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "OpenTelemetry",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "opentelemetry"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Terraform",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "terraform"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Ansible",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "ansible"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Infrastructure as Code",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "infrastructure as code",
+    "infrastructure as-code"
+   ],
+   "case_sensitive_aliases": [
+    "IaC"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "AWS",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "aws",
+    "amazon web services"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "AWS CDK",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "aws cdk"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Azure",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "azure"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "GCP",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "gcp",
+    "google cloud"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Cloud Computing",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "cloud computing",
+    "infrastructure cloud",
+    "cloud public",
+    "cloud prive"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "DevOps",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "devops"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "DevSecOps",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "devsecops"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "AIOps",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "aiops"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Observabilité",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "observabilite"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "OPA Gatekeeper",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "opa gatekeeper",
+    "gatekeeper"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "NetworkPolicies",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "networkpolicies",
+    "network policies"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Zero Trust",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "zero trust"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Virtualisation",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "machines virtuelles",
+    "vmware",
+    "virtualisation"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Cybersécurité",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "cybersecurite",
+    "securite de l'information",
+    "securite des systemes d'information",
+    "securite informatique"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "IAM",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "identity and access management"
+   ],
+   "case_sensitive_aliases": [
+    "IAM"
+   ],
+   "scope": "no_sujet"
+  },
+  {
+   "name": "IGA",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "identity governance"
+   ],
+   "case_sensitive_aliases": [
+    "IGA"
+   ],
+   "scope": "no_sujet"
+  },
+  {
+   "name": "OWASP",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "owasp",
+    "owasp zap"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Burp Suite",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "burp suite",
+    "burp"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SIEM",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "siem"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Pentest",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "pentest",
+    "tests d'intrusion",
+    "penetration testing"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ISO 27001",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "iso/iec 27001",
+    "iso 27001"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "PKI",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "pki"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "entra id",
+    "microsoft entra id"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Active Directory",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "active directory"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "TLS",
+   "category": "Sécurité & Réseaux",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "TLS"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "TCP/IP",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "tcp/ip"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "DNS",
+   "category": "Sécurité & Réseaux",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "DNS"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "DHCP",
+   "category": "Sécurité & Réseaux",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "DHCP"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Wi-Fi",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "wi-fi",
+    "wifi"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "VoIP",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "voip"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Réseaux informatiques",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "reseaux informatiques",
+    "cisco"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Firewall",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "firewall",
+    "pare-feu"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ESP32",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "esp32"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ESP-IDF",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "esp-idf"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "PlatformIO",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "platformio"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MQTT",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "mqtt",
+    "mosquitto"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "KiCad",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "kicad"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Arduino",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "arduino"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "STM32",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "stm32"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Raspberry Pi",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "raspberry pi"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Firmware",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "firmware"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Systèmes embarqués",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "systeme embarque",
+    "systemes embarques"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "IoT",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "iot",
+    "internet des objets"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "M5Stack",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "m5stack"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Automate programmable",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "automate programmable",
+    "automates programmables",
+    "plc"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "TIA Portal",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "tia portal"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "EPLAN",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "eplan"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Grafcet",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "grafcet",
+    "grafcets"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SCADA",
+   "category": "Embarqué & IoT",
+   "aliases": [
+    "scada"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP",
+   "category": "ERP & Low-code",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "SAP"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "SAP S/4HANA",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "s/4hana",
+    "sap s/4hana"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP Fiori",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "fiori",
+    "sapui5"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP BTP",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap btp"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP ABAP",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "abap"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP FI/CO",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "fi/co",
+    "fi-co",
+    "sap fi/co"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP SD",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap sd"
+   ],
+   "case_sensitive_aliases": [
+    "SD"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "SAP MM",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap mm"
+   ],
+   "case_sensitive_aliases": [
+    "MM"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "BlueCherry ERP",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "bluecherry",
+    "bluecherry erp"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Navision",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "navision"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ERP",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "erp"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Zoho",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "zoho",
+    "zoho crm",
+    "zoho flow"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "CRM",
+   "category": "Design & Marketing",
+   "aliases": [
+    "crm"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Dynamics 365",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "dynamics 365",
+    "microsoft dynamics"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "HubSpot",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "hubspot"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SharePoint",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sharepoint"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Microsoft 365",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "microsoft 365",
+    "m365"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Power Apps",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "power apps"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Power Automate",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "power automate"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Copilot Studio",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "copilot studio",
+    "microsoft copilot studio"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ServiceNow",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "servicenow"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Intune",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "intune"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SCCM",
+   "category": "ERP & Low-code",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "SCCM"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "UiPath",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "uipath"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "RPA",
+   "category": "ERP & Low-code",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "RPA"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "n8n",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "n8n"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Zapier",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "zapier"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Windows",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "windows"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Low-code / No-code",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "low-code",
+    "no-code"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Selenium",
+   "category": "Test & Qualité",
+   "aliases": [
+    "selenium"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Playwright",
+   "category": "Test & Qualité",
+   "aliases": [
+    "playwright"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Cypress",
+   "category": "Test & Qualité",
+   "aliases": [
+    "cypress"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "JUnit",
+   "category": "Test & Qualité",
+   "aliases": [
+    "junit"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "TestNG",
+   "category": "Test & Qualité",
+   "aliases": [
+    "testng"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Cucumber",
+   "category": "Test & Qualité",
+   "aliases": [
+    "cucumber"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Robot Framework",
+   "category": "Test & Qualité",
+   "aliases": [
+    "robot framework"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "REST Assured",
+   "category": "Test & Qualité",
+   "aliases": [
+    "rest assured"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Postman",
+   "category": "Test & Qualité",
+   "aliases": [
+    "postman"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "pytest",
+   "category": "Test & Qualité",
+   "aliases": [
+    "pytest"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Testcontainers",
+   "category": "Test & Qualité",
+   "aliases": [
+    "testcontainers"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Tests automatisés",
+   "category": "Test & Qualité",
+   "aliases": [
+    "tests automatises",
+    "automatisation des tests",
+    "test automation",
+    "tests unitaires",
+    "tests de non-regression"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Allure",
+   "category": "Test & Qualité",
+   "aliases": [
+    "allure",
+    "allure reports"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Agile/Scrum",
+   "category": "Méthode & Outil",
+   "aliases": [
+    "agile",
+    "scrum",
+    "kanban"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "UML",
+   "category": "Méthode & Outil",
+   "aliases": [
+    "uml"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "BPMN",
+   "category": "Méthode & Outil",
+   "aliases": [
+    "bpmn"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Jira",
+   "category": "Méthode & Outil",
+   "aliases": [
+    "jira"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "MATLAB",
+   "category": "Méthode & Outil",
+   "aliases": [
+    "matlab",
+    "simulink"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Figma",
+   "category": "Design & Marketing",
+   "aliases": [
+    "figma"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Canva",
+   "category": "Design & Marketing",
+   "aliases": [
+    "canva"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Adobe Creative Cloud",
+   "category": "Design & Marketing",
+   "aliases": [
+    "adobe creative cloud",
+    "adobe"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Photoshop",
+   "category": "Design & Marketing",
+   "aliases": [
+    "photoshop"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Illustrator",
+   "category": "Design & Marketing",
+   "aliases": [
+    "illustrator"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "After Effects",
+   "category": "Design & Marketing",
+   "aliases": [
+    "after effects"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Premiere Pro",
+   "category": "Design & Marketing",
+   "aliases": [
+    "premiere pro"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Blender",
+   "category": "Design & Marketing",
+   "aliases": [
+    "blender"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "CapCut",
+   "category": "Design & Marketing",
+   "aliases": [
+    "capcut"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Genially",
+   "category": "Design & Marketing",
+   "aliases": [
+    "genially"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Manim",
+   "category": "Design & Marketing",
+   "aliases": [
+    "manim"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Motion Design",
+   "category": "Design & Marketing",
+   "aliases": [
+    "motion design"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "UX/UI",
+   "category": "Design & Marketing",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "UX",
+    "UI"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "SEO",
+   "category": "Design & Marketing",
+   "aliases": [
+    "generative engine optimization"
+   ],
+   "case_sensitive_aliases": [
+    "SEO",
+    "GEO"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Google Ads",
+   "category": "Design & Marketing",
+   "aliases": [
+    "google ads"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Meta Ads / Business Suite",
+   "category": "Design & Marketing",
+   "aliases": [
+    "meta business suite",
+    "meta ads manager"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Search Console",
+   "category": "Design & Marketing",
+   "aliases": [
+    "search console"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "WCAG",
+   "category": "Design & Marketing",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "WCAG"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "IFRS",
+   "category": "Normes & Domaine",
+   "aliases": [
+    "ifrs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ISA (audit)",
+   "category": "Normes & Domaine",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "ISA"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "SOX",
+   "category": "Normes & Domaine",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "SOX"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "ITGC",
+   "category": "Normes & Domaine",
+   "aliases": [
+    "itgc"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "RGPD/GDPR",
+   "category": "Normes & Domaine",
+   "aliases": [
+    "rgpd",
+    "gdpr"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ISO 14001",
+   "category": "Normes & Domaine",
+   "aliases": [
+    "iso 14001"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ISO 45001",
+   "category": "Normes & Domaine",
+   "aliases": [
+    "iso 45001"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ISO 26000",
+   "category": "Normes & Domaine",
+   "aliases": [
+    "iso 26000"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "CAO / CAD",
+   "category": "Industrie & Énergie",
+   "aliases": [
+    "solidworks",
+    "autocad",
+    "catia"
+   ],
+   "case_sensitive_aliases": [
+    "CAO"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "FEA",
+   "category": "Industrie & Énergie",
+   "aliases": [
+    "elements finis"
+   ],
+   "case_sensitive_aliases": [
+    "FEA"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "pvlib",
+   "category": "Industrie & Énergie",
+   "aliases": [
+    "pvlib"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "NASA POWER",
+   "category": "Industrie & Énergie",
+   "aliases": [
+    "nasa power"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Excel",
+   "category": "Bureautique",
+   "aliases": [
+    "excel"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Tableaux de bord",
+   "category": "Concept général",
+   "aliases": [
+    "tableau de bord",
+    "tableaux de bord",
+    "dashboard",
+    "dashboards"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Automatisme industriel",
+   "category": "Industrie & Énergie",
+   "aliases": [
+    "automatisme",
+    "automatismes",
+    "informatique industrielle"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Push Notifications",
+   "category": "Web & Mobile",
+   "aliases": [
+    "notifications push",
+    "push notifications",
+    "fcm",
+    "apns"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "WhatsApp Business API",
+   "category": "Web & Mobile",
+   "aliases": [
+    "whatsapp business api",
+    "whatsapp business"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SMTP",
+   "category": "Web & Mobile",
+   "aliases": [
+    "smtp"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "QR Code",
+   "category": "Web & Mobile",
+   "aliases": [
+    "qr code",
+    "qr codes"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Webhooks",
+   "category": "Web & Mobile",
+   "aliases": [
+    "webhooks",
+    "webhook"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "EAS (Expo)",
+   "category": "Web & Mobile",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "EAS"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Zustand",
+   "category": "Web & Mobile",
+   "aliases": [
+    "zustand"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Recharts",
+   "category": "Web & Mobile",
+   "aliases": [
+    "recharts"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Spring Data",
+   "category": "Web & Mobile",
+   "aliases": [
+    "spring data"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Maven",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "maven",
+    "gradle"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Ingress",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "ingress"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Ethernet",
+   "category": "Sécurité & Réseaux",
+   "aliases": [
+    "ethernet"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Microsoft Graph",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "microsoft graph",
+    "microsoft graph api"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Microsoft Teams",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "microsoft teams"
+   ],
+   "case_sensitive_aliases": [
+    "Teams"
+   ],
+   "scope": "any"
+  },
+  {
+   "name": "Make",
+   "category": "ERP & Low-code",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "Make"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "Workflow Automation",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "workflow automation",
+    "workflows automatises"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP Joule",
+   "category": "ERP & Low-code",
+   "aliases": [],
+   "case_sensitive_aliases": [
+    "Joule"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "SAP CO",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap co"
+   ],
+   "case_sensitive_aliases": [
+    "CO"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "SAP WM",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap wm"
+   ],
+   "case_sensitive_aliases": [
+    "WM"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "SAP LE",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap le"
+   ],
+   "case_sensitive_aliases": [
+    "LE"
+   ],
+   "scope": "list_only"
+  },
+  {
+   "name": "Blockchain",
+   "category": "Web & Mobile",
+   "aliases": [
+    "hyperledger fabric",
+    "hyperledger",
+    "blockchain"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "GS1 Digital Link",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "gs1 digital link"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Runway",
+   "category": "ML & IA",
+   "aliases": [
+    "runway"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Kling",
+   "category": "ML & IA",
+   "aliases": [
+    "kling"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "ElevenLabs",
+   "category": "ML & IA",
+   "aliases": [
+    "elevenlabs"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Inkscape",
+   "category": "Design & Marketing",
+   "aliases": [
+    "inkscape"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Penpot",
+   "category": "Design & Marketing",
+   "aliases": [
+    "penpot"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Lottie",
+   "category": "Design & Marketing",
+   "aliases": [
+    "lottie"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Google Sheets",
+   "category": "Bureautique",
+   "aliases": [
+    "google sheets"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "Azure DevOps",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "azure devops"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "AWS CloudWatch",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "cloudwatch"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  },
+  {
+   "name": "SAP Migration Cockpit",
+   "category": "ERP & Low-code",
+   "aliases": [
+    "sap migration cockpit",
+    "migration cockpit"
+   ],
+   "case_sensitive_aliases": [],
+   "scope": "any"
+  }
+ ]
+}
