@@ -1,4 +1,3 @@
-
 """
 SKILLMAP TN - Agent Integration Layer
 
@@ -8,6 +7,14 @@ Currently uses mock implementations.
 Real implementations from Members 1, 2, 3 and 4
 will be integrated when available.
 """
+
+import logging
+import os
+
+from src.machine_learning.classifier import (
+    ModelNotFoundError,
+    classify_jobs as ml_classify_jobs,
+)
 
 from src.agents.mock_tools import (
     get_job_data as mock_get_job_data,
@@ -24,6 +31,9 @@ from src.agents.validation import (
     validate_market_analysis,
     validate_skill_gap
 )
+
+
+logger = logging.getLogger(__name__)
 
 
 def get_job_data():
@@ -47,11 +57,27 @@ def extract_job_skills(jobs):
 
 
 def classify_jobs(jobs):
-    """Member 3: Classify and validate job categories."""
+    """Member 3: Classify and validate job categories.
+
+    Uses the trained model (src/machine_learning). If the model file is
+    missing (it is not versioned in Git), a warning is logged and the mock is
+    used so the rest of the workflow still runs. Set SKILLMAP_STRICT_ML=1 to
+    raise instead of falling back.
+    """
 
     validate_jobs(jobs)
 
-    categories = mock_classify_jobs(jobs)
+    try:
+        categories = ml_classify_jobs(jobs)
+    except ModelNotFoundError:
+        if os.getenv("SKILLMAP_STRICT_ML") == "1":
+            raise
+        logger.warning(
+            "ML model not found: using the MOCK classifier. "
+            "Run: python -m src.machine_learning.train"
+        )
+        categories = mock_classify_jobs(jobs)
+
     validate_job_categories(categories)
 
     return categories
