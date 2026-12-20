@@ -77,6 +77,8 @@ Allowed categories:
 - Software Development
 - Systems & Networks
 - Cloud / DevOps / Cybersecurity
+- Embedded & IoT
+- Non-IT
 
 ## Member 4 - Market Analysis
 

@@ -9,9 +9,10 @@ ALLOWED_CATEGORIES = {
     "Data & BI",
     "Software Development",
     "Systems & Networks",
-    "Cloud / DevOps / Cybersecurity"
+    "Cloud / DevOps / Cybersecurity",
+    "Embedded & IoT",
+    "Non-IT",
 }
-
 
 def validate_jobs(jobs):
     """Validate the output of Member 1."""
